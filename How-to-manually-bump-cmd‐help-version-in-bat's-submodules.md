@@ -34,6 +34,12 @@ So we have to update the highlighting of that message in `bat` and make a PR:
 - Commit everything together
 - Make a PR ([example](https://github.com/sharkdp/bat/pull/2819))
 
+After that, to recover the custom bat syntaxes & themes for our `bat` installation:
+
+```bash
+bat cache --build
+```
+
 ---
 
 References:
