@@ -9,4 +9,4 @@ Whenever a new version of `bat` is released:
 - [ ] update the `bat` & `syntect` versions used in tests
   - [ ] bump `BAT_VERSION` in `tests/docker/bat-test.dockerfile`
   - [ ] match `SYNTECT_VERSION` in `tests/docker/syntest.dockerfile` to [the one in `bat`](https://github.com/sharkdp/bat/blob/master/Cargo.lock)
-  - [ ] re-run all tests and commit any changes 
+  - [ ] re-run all tests and commit any changes
