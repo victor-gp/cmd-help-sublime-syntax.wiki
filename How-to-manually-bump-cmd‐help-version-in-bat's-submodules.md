@@ -16,7 +16,9 @@ But when the regression test message changes, we break the tests there and the D
 - Clone the `bat` repository and `cd` in
 - Update the submodule to latest:
 
-  `git submodule update --remote assets/syntaxes/02_Extra/cmd-help`
+  ```bash
+  git submodule update --remote assets/syntaxes/02_Extra/cmd-help
+  ```
 
 - Build a bat binary with modified syntaxes and themes:
 
@@ -27,11 +29,13 @@ But when the regression test message changes, we break the tests there and the D
 
 - Run syntax highlighting regression tests:
 
-  `tests/syntax_tests/update.sh`
+  ```bash
+  tests/syntax_tests/update.sh
+  ```
 
 - Update the Changelog in their style
 - Commit everything together
-- Make the PR ([example](#))
+- Make a PR ([example](#))
 
 ---
 
