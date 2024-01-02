@@ -5,7 +5,7 @@ Whenever a new version of `bat` is released:
   - tag format like `bat-v<x.y.z>`
   - message like "Version of the syntax included with bat v<x.y.z>"
   - with the same date as their release but time 23:59:59 (GIT_COMMITTER_DATE)
-  - `GIT_COMMITTER_DATE="<date>" git tag -am "<message>" bat-v<x.y.z> <commit-SHA>`
+  - `GIT_COMMITTER_DATE="<date>" git tag -am "<msg>" <tag> <commit-SHA>`
 - [ ] update the `bat` & `syntect` versions used in tests
   - [ ] bump `BAT_VERSION` in `tests/docker/bat-test.dockerfile`
   - [ ] match `SYNTECT_VERSION` in `tests/docker/syntest.dockerfile` to [the one in `bat`](https://github.com/sharkdp/bat/blob/master/Cargo.lock)
