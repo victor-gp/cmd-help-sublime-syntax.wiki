@@ -15,4 +15,5 @@ Whenever a new version of `bat` is released:
     docker image rm syntest
     ```
 
-  - [ ] re-run all tests and commit any changes
+  - [ ] re-run all tests
+  - [ ] commit any changes
