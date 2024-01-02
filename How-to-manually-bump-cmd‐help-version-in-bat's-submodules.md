@@ -1,6 +1,6 @@
-In the `bat` project, the sample test messsage we use to test `cmd-help` for regression comes from `bat v0.22.1`.
+In the `bat` project, we use a sample test messsage to test `cmd-help` for regression.
 
-We also track that sample in this project ([source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt)).
+We also track that sample (`bat-short-0.22.1`) in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
 
 If the highlighted version changes while running tests (and we merge into `main`), we have to propagate that change to `bat`.
 
