@@ -1,4 +1,4 @@
-Welcome to the cmd-help.sublime-syntax wiki!
+Welcome to the `cmd-help.sublime-syntax` wiki!
 
 ## Chores:
 
