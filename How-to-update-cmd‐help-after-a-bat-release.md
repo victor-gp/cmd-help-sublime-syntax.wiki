@@ -3,7 +3,7 @@ Whenever a new version of `bat` is released:
 - [ ] add a new tag to `cmd-help` (3m)
 
   ```bash
-  GIT_COMMITTER_DATE="<date>" git tag -am "<msg>" <tag> <commit-SHA>`
+  GIT_COMMITTER_DATE="<datetime>" git tag -am "<msg>" <tag> <commit-SHA>`
   ```
 
   - on the latest commit of cmd-help that was [included in the release](https://github.com/sharkdp/bat/tree/master/assets/syntaxes/02_Extra)
