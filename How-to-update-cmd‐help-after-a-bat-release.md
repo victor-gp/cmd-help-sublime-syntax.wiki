@@ -11,6 +11,7 @@ Whenever a new version of `bat` is released:
   - `msg="Version of the syntax included with bat v<x.y.z>"`
   - `datetime="<yyyy-MM-dd> 23:59:59"`, on the same date as the new bat version was released
   - validate with `git tag -ln` and `git show v<x.y.z>`
+  - `git push --tags`
 
 - [ ] update the `bat` & `syntect` versions used in tests (5-10m)
   - [ ] bump `BAT_VERSION` in `tests/docker/bat-test.dockerfile`
