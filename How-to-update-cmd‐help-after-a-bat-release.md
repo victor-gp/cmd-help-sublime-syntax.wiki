@@ -1,6 +1,6 @@
 Whenever a new version of `bat` is released:
 
-- [ ] add a new tag to `cmd-help` (3m)
+- [ ] add a new tag to `cmd-help` (5m)
 
   ```bash
   GIT_COMMITTER_DATE="<datetime>" git tag -am "<msg>" <tag> <commit-SHA>`
