@@ -3,13 +3,14 @@ Whenever a new version of `bat` is released:
 - [ ] add a new tag to `cmd-help` (5m)
 
   ```bash
-  GIT_COMMITTER_DATE="<datetime>" git tag -am "<msg>" <tag> <commit-SHA>`
+  GIT_COMMITTER_DATE="$datetime" git tag -am "$msg" $tag <commit-SHA>`
   ```
 
   - on the latest commit of cmd-help that was [included in the release](https://github.com/sharkdp/bat/tree/master/assets/syntaxes/02_Extra)
-  - tag format like `bat-v<x.y.z>`
-  - message like "Version of the syntax included with bat v<x.y.z>"
-  - with the same date as their release but time 23:59:59 (GIT_COMMITTER_DATE)
+  - `tag=bat-v<x.y.z>`
+  - `msg="Version of the syntax included with bat v<x.y.z>"`
+  - `datetime="<yyyy-MM-dd> 23:59:59"`, on the same date as the new bat version was released
+  - validate with `git tag -ln` and `git show v<x.y.z>`
 
 - [ ] update the `bat` & `syntect` versions used in tests (5-10m)
   - [ ] bump `BAT_VERSION` in `tests/docker/bat-test.dockerfile`
