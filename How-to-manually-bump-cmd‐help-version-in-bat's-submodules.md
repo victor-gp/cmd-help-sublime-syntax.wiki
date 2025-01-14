@@ -1,4 +1,4 @@
-In the `bat` project, they use a sample test messsage to test `cmd-help` for regression.
+In the `bat` project, they use a sample test message to test `cmd-help` for regression ([source](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/source/cmd-help/test.cmd-help), [highlighted](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/highlighted/cmd-help/test.cmd-help)).
 
 We also track that sample (`bat-short-0.22.1`) in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
 
