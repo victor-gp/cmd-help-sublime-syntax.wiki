@@ -17,12 +17,6 @@ Whenever a new version of `bat` is released:
   - [ ] bump `BAT_VERSION` in `tests/docker/bat-test.dockerfile`
   - [ ] match `SYNTECT_VERSION` in `tests/docker/syntest.dockerfile` to [the one in `bat`](https://github.com/sharkdp/bat/blob/master/Cargo.lock)
   - [ ] see if we need to update base image versions (for Debian, Rust)
-  - [ ] remove the Docker image for `syntest`, so `tests/syntax.py` is forced to rebuild:
-
-    ```bash
-    docker image rm syntest
-    ```
-
   - [ ] re-run all tests
 
     ```bash
