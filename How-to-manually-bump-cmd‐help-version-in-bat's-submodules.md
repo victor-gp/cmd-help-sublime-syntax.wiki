@@ -1,6 +1,6 @@
 In the `bat` project, they use a sample test message to test `cmd-help` for regression ([source](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/source/cmd-help/test.cmd-help), [highlighted](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/highlighted/cmd-help/test.cmd-help)).
 
-We also track that sample (`bat-short-0.22.1`) in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
+We also track that sample in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
 
 If the highlighted version changes while running tests (and we merge the changes into `main`), we have to propagate that test change to `bat`.
 
@@ -38,9 +38,9 @@ So we have to update the highlighting of that message in `bat` and make a PR. ([
 
 ## Clean up
 
-Consider if you want to downgrade `bat` from this unreleased version to the previous one you had installed.
+Consider if you want to downgrade `bat` from this unreleased version you built & installed to the previous one you had installed.
 
-In any case, run this to recover the custom `bat` syntaxes & themes for your `bat` installation:
+In any case, run this to restore the custom `bat` syntaxes & themes for your `bat` installation:
 
 ```bash
 bat cache --build
