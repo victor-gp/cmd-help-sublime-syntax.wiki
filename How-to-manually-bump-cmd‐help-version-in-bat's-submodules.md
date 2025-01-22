@@ -37,6 +37,7 @@ So we have to update the highlighting of that message in `bat` and make a PR. ([
   ```bash
   tests/syntax_tests/update.sh
   ```
+
 - Git add _only_ the updated highlighted test file for cmd-help, nothing else
 - Update the Changelog in their style (see PR example above)
 - Commit everything together
@@ -54,5 +55,5 @@ bat cache --build
 
 ## References
 
-- https://github.com/sharkdp/bat#development
-- https://github.com/sharkdp/bat/blob/master/doc/assets.md#syntax-tests
+- <https://github.com/sharkdp/bat#development>
+- <https://github.com/sharkdp/bat/blob/master/doc/assets.md#syntax-tests>
