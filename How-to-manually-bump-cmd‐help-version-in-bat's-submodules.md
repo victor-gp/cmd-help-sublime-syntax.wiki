@@ -2,7 +2,7 @@ In the `bat` project, they use a sample test message to test `cmd-help` for regr
 
 We also track that sample in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
 
-If the highlighted version changes while running tests (and we merge the changes into `main`), we have to propagate that test change to `bat`.
+If our highlighted version changes while running tests (and we merge the changes into `main`), we have to propagate that test change to `bat`.
 
 That's because, normally, `cmd-help.sublime-syntax` is automatically updated by `bat`'s Dependabot setup. ([example](https://github.com/sharkdp/bat/pull/2463))
 
