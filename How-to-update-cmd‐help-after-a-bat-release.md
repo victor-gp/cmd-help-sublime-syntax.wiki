@@ -26,3 +26,6 @@ Whenever a new version of `bat` is released:
     ```
 
   - [ ] commit any changes
+
+- [ ] consider adding the current `bat` help messages (`--help` and `-h`) to the test body
+  - (you need to update your local bat installation to do this!)
