@@ -1,0 +1,152 @@
+The following configuration tips work for **Bash, Zsh and Fish** unless otherwise stated.
+
+These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, `.bash_profile`, `.zprofile`, etc.)
+
+There's [a snippets section at the end](#all-of-the-above) including all of the options discussed here.
+
+**[Contributions are welcome](./How-to-contribute-to-this-wiki.md) for covering other shell environments,** including Windows shells like Powershell.
+
+## Basic configuration
+
+Add an alias with all the options you want when running a help message through `bat` + `cmd-help`.
+
+For instance, the bare minimum is this:
+
+```sh
+alias bathelp='bat --plain --language=help'
+```
+
+Then you can use it like `$ <SOME_CMD> --help | bathelp`
+
+You may want to add further options to the `bat` command:
+
+- `--theme=<THEME_NAME>`, if you want to use [a different `bat` theme than your default.](./Theme-support.md)
+- `--paging=always` if you want `bat` to always use a pager when displaying the help message, even when it fits the screen.
+- `--paging=never` if you never want, even when the help message doesn't fit the screen.
+- etc.
+
+## `help` function
+
+You can add a help function so you can do `$ help <SOME_CMD>`
+
+For Bash, Zsh:
+
+```sh
+help() {
+    "$@" --help 2>&1 | bathelp
+}
+```
+
+For Fish:
+
+```fish
+function help
+    $argv --help 2>&1 | bathelp
+end
+```
+
+Caveats, considerations:
+
+- [Bash has a `help` builtin](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-help), this function would override it.
+- You could name the function differently, e.g.: `helpb`, `helb`, `belp`.
+- Or if you override it, you can still use the original with the `command` builtin: `$ command help <ARGS>`
+
+## `--help` enhancement (Zsh, Fish)
+
+You can make `--help` into a global alias (Zsh) or an abbreviation (Fish) to enhance the default form: `$ <SOME_CMD> --help`
+
+You can also do the same for the shorthand `-h`.
+
+For Zsh:
+
+```zsh
+alias -g -- --help='--help 2>&1 | bathelp'
+alias -g -- -h='-h 2>&1 | bathelp'
+```
+
+For Fish:
+
+```fish
+abbr --add --position=anywhere -- --help '--help 2>&1 | bathelp'
+abbr --add --position=anywhere -- -h '-h 2>&1 | bathelp'
+```
+
+Caveats, considerations:
+
+- In some cases, `-h` is not a shorthand for `--help` (e.g.: `ls`).
+- To run the default, unaltered `--help`:
+  - On Zsh: prepend it with a backslash: `<SOME_CMD> \--help`
+  - On Fish: press `Ctrl+Space` after `--help` and it won't expand the abbreviation.
+- Alternatively, you can name the alias something like `--helpb`
+  - Which is friendly to edit (add `b`) into a previous `--help` command with `ArrowUp`.
+  - As well as to edit out (remove `b`) when `bathelp` makes a mess.
+
+## Removing special characters from the help message
+
+Some commands format their help messages with characters that are intractable for the `cmd-help` syntax. In such cases, the syntax tries to make an early exit to avoid adding colors on top of other formatting and making the message confusing.
+
+But you can remove those special characters from the help message before it's evaluated by the syntax.
+
+### Removing overstrike formatting
+
+Some commands use [overstriking](https://unix.stackexchange.com/questions/118707/what-is-the-name-of-the-formatting-output-from-man/118709) for their help messages (e.g.: `less`, `fish`).
+
+You can remove overstriking by adding this `sed` filter before the `bat` command:
+
+```sh
+alias bathelp="sed 's/.\x08//g' | bat --plain --language=help"
+```
+
+### Removing ANSI escape sequences
+
+`cmd-help` can't handle escape sequences like color codes, bold or underline.
+
+Most commands don't include this kind of formatting in their help message when they run into a pipe, like when using `bathelp`. But some still print them (e.g.: the `delta` git pager).
+
+You can remove escape sequences by adding `--strip-ansi` to your `bathelp` options:
+
+```sh
+alias bathelp='bat --plain --language=help --strip-ansi=always'
+```
+
+Caveats, considerations:
+
+- If the help message is already formatted (especially with ANSI color codes), chances are that `cmd-help` won't do a better job at highlighting the message's syntax.
+- On the other hand, you may still prefer the familiarity and consistency of the `bathelp` syntax highlighing.
+
+## All of the above
+
+These snippets include all of the options discussed in this page. Use the one that applies to your shell.
+
+You may want to make this config yours by removing what you don't use, [customizing the `bat` theme](./Theme-support.md), adding [other `bat` options you want](#basic-configuration), etc.
+
+### For Bash
+
+```bash
+alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+help() {
+    "$@" --help 2>&1 | bathelp
+}
+```
+
+### For Zsh
+
+```zsh
+alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+help() {
+    "$@" --help 2>&1 | bathelp
+}
+alias -g -- --help='--help 2>&1 | bathelp'
+alias -g -- -h='-h 2>&1 | bathelp'
+```
+
+### For Fish
+
+```fish
+alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+function help
+    $argv --help 2>&1 | bathelp
+end
+abbr --add --position=anywhere -- --help '--help 2>&1 | bathelp'
+abbr --add --position=anywhere -- -h '-h 2>&1 | bathelp'
+```
