@@ -1,10 +1,10 @@
 ## Welcome!
 
-Contributions to this wiki are welcome, especially on [the User Manual pages](./Home.md#user-manual).
+Contributions to this wiki are welcome, especially on [the User Manual pages](./Home#user-manual).
 
 Some ways you can help include:
 
-- tell us if you use `bathelp` in a way we don't cover (see [our configuration tips](./Configuration-tips.md))
+- tell us if you use `bathelp` in a way we don't cover (see [our configuration tips](./Configuration-tips))
 - explain your `bathelp` setup on a shell environment we still don't cover
 - fix mistakes in our setup. Is there something that doesn't work for you? Tell us.
 

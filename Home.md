@@ -2,10 +2,10 @@ Welcome to the `cmd-help.sublime-syntax` wiki!
 
 ## User manual
 
-- [Configuration tips](./Configuration-tips.md)
+- [Configuration tips](./Configuration-tips)
 - [Syntax highlighting demo](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples) <!--//TODO: move command examples here-->
-- [Theme support](./Theme-support.md)
-- [Contributing to this wiki](./Contributing-to-this-wiki.md)
+- [Theme support](./Theme-support)
+- [Contributing to this wiki](./Contributing-to-this-wiki)
 
 ## Maintenance chores
 

@@ -4,7 +4,7 @@ These config lines should go in your respective shell's configuration file (`.ba
 
 There's [a snippets section at the end](#all-of-the-above) including all of the options discussed here.
 
-**[Contributions are welcome](./Contributing-to-this-wiki.md) for covering other shell environments,** including Windows shells like Powershell.
+**[Contributions are welcome](./Contributing-to-this-wiki) for covering other shell environments,** including Windows shells like Powershell.
 
 ## Basic configuration
 
@@ -20,7 +20,7 @@ Then you can use it like `$ <SOME_CMD> --help | bathelp`
 
 You may want to add further options to the `bat` command:
 
-- `--theme=<THEME_NAME>`, if you want to use [a different `bat` theme than your default.](./Theme-support.md)
+- `--theme=<THEME_NAME>`, if you want to use [a different `bat` theme than your default.](./Theme-support)
 - `--paging=always` if you want `bat` to always use a pager when displaying the help message, even when it fits the screen.
 - `--paging=never` if you never want, even when the help message doesn't fit the screen.
 - etc.
@@ -118,7 +118,7 @@ Caveats, considerations:
 
 These snippets include all of the options discussed in this page. Use the one that applies to your shell.
 
-You may want to make this config yours by removing what you don't use, [customizing the `bat` theme](./Theme-support.md), adding [other `bat` options you want](#basic-configuration), etc.
+You may want to make this config yours by removing what you don't use, [customizing the `bat` theme](./Theme-support), adding [other `bat` options you want](#basic-configuration), etc.
 
 ### For Bash
 
