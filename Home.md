@@ -5,7 +5,7 @@ Welcome to the `cmd-help.sublime-syntax` wiki!
 - [Configuration tips](./Configuration-tips.md)
 - [Syntax highlighting demo](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples) <!--//TODO: move command examples here-->
 - [Theme support](./Theme-support.md)
-- [How to contribute to this wiki](./How-to-contribute-to-this-wiki.md)
+- [Contributing to this wiki](./Contributing-to-this-wiki.md)
 
 ## Maintenance chores
 
