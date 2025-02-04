@@ -18,7 +18,7 @@ alias bathelp='bat --plain --language=help' --theme='Sublime Snazzy' --italic-te
 You can find examples of all the supported themes [in the demos section below](#theme-support-demos).
 -->
 
-### What do we mean by 'support'?
+### What do we mean by _support_?
 
 We consider a `bat` theme to be supported if the colors it uses for each `cmd-help` scope (token type) are different.
 
