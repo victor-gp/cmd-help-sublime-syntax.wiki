@@ -4,9 +4,9 @@ Contributions to this wiki are welcome, especially on [the User Manual pages](./
 
 Some ways you can help include:
 
-- tell us if you use `bathelp` in a way we don't cover (see [our configuration tips](./Configuration-tips))
-- explain your `bathelp` setup on a shell environment we still don't cover
-- fix mistakes in our setup. Is there something that doesn't work for you? Tell us.
+- Tell us about your awesome helpers for using `bathelp` (if not already explained in [our configuration tips](./Configuration-tips))
+- Explain your `bathelp` setup on a shell environment we still don't cover
+- Fix mistakes in our setup. Is there something that doesn't work for you? Tell us.
 
 We're especially interested in **documenting `bathelp` setups on Windows shells like Powershell.**
 
