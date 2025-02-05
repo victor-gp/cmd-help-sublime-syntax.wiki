@@ -80,6 +80,8 @@ Caveats, considerations:
 - Alternatively, you can name the alias something like `--helpb`
   - Which is friendly to edit (add `b`) into a previous `--help` command with `ArrowUp`.
   - As well as to edit out (remove `b`) when `bathelp` makes a mess.
+- Enhancing `--help` also has the benefit that you can add runtime options to `bathelp` (unlike when using a `help` function).
+  - e.g.: if you want a help message not to be paginated, you can do: `<SOME_CMD> --help --paging=never`
 
 ## Removing special characters from the help message
 
