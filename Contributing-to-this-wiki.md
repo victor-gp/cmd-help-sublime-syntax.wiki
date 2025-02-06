@@ -26,6 +26,8 @@ examples:
 https://github.com/marketplace/actions/github-wiki-action
 https://github.com/marketplace/actions/publish-to-github-wiki
 (but they don't cover other project -> wiki nor wiki -> project)
+this one runs across projects:
+https://github.com/marketplace/actions/wiki-update
 -->
 
 We can consider other approaches too, just open an issue and let's talk!
