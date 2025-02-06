@@ -21,6 +21,11 @@ Alternatively, [this StackOverflow answer](https://stackoverflow.com/questions/1
 <!--TODO: host my own fork of this wiki?
 on victor-gp/cmd-help-sublime-syntax.wiki (or -wiki)
 and setup bi-directional updates with GH Actions?
+
+examples:
+https://github.com/marketplace/actions/github-wiki-action
+https://github.com/marketplace/actions/publish-to-github-wiki
+(but they don't cover other project -> wiki nor wiki -> project)
 -->
 
 We can consider other approaches too, just open an issue and let's talk!
