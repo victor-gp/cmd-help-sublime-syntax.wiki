@@ -16,7 +16,7 @@ For instance, the bare minimum is this:
 alias bathelp='bat --plain --language=help'
 ```
 
-Then you can use it like `$ <SOME_CMD> --help | bathelp`
+Then you can use it like `$ <CMD> --help | bathelp`
 
 You may want to add further options to the `bat` command:
 
@@ -27,7 +27,7 @@ You may want to add further options to the `bat` command:
 
 ## `help` function
 
-You can add a help function so you can do `$ help <SOME_CMD>`
+You can add a help function so you can do `$ help <CMD>`
 
 For Bash, Zsh:
 
@@ -53,7 +53,7 @@ Caveats, considerations:
 
 ## `--help` enhancement (Zsh, Fish)
 
-You can make `--help` into a global alias (Zsh) or an abbreviation (Fish) to enhance the default form: `$ <SOME_CMD> --help`
+You can make `--help` into a global alias (Zsh) or an abbreviation (Fish) to enhance the default form: `$ <CMD> --help`
 
 You can also do the same for the shorthand `-h`.
 
@@ -75,13 +75,13 @@ Caveats, considerations:
 
 - In some cases, `-h` is not a shorthand for `--help` (e.g.: `ls`).
 - To run the default, unaltered `--help`:
-  - On Zsh: prepend it with a backslash: `<SOME_CMD> \--help`
+  - On Zsh: prepend it with a backslash: `<CMD> \--help`
   - On Fish: press `Ctrl+Space` after `--help` and it won't expand the abbreviation.
 - Alternatively, you can name the alias something like `--helpb`
   - Which is friendly to edit (add `b`) into a previous `--help` command with `ArrowUp`.
   - As well as to edit out (remove `b`) when `bathelp` makes a mess.
 - Enhancing `--help` also has the benefit that you can add runtime options to `bathelp` (unlike when using a `help` function).
-  - e.g.: if you want a help message not to be paginated, you can do: `<SOME_CMD> --help --paging=never`
+  - e.g.: if you want a help message not to be paginated, you can do: `<CMD> --help --paging=never`
 
 ## Removing special characters from the help message
 
