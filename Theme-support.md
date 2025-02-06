@@ -84,6 +84,8 @@ You can find screenshots for each working theme [in the demo branch.](https://gi
 
 Or better yet, look up [the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
 
+[[/assets/examples-theme/cmd-help-example.png|alt text]]
+
 <!--TODO: update & add images here
 
 Sorted by `bat --list-themes` order. Unsupported themes not included.
