@@ -6,7 +6,7 @@ There's [a snippets section at the end](#all-of-the-above) including all of the 
 
 **[Contributions are welcome](./Contributing-to-this-wiki) for covering other shell environments,** including Windows shells like Powershell.
 
-## `bathelp` basic alias
+## `bathelp` alias (basic configuration)
 
 Add an alias with all the options you want when running a help message through `bat` + `cmd-help`.
 
@@ -120,7 +120,7 @@ Caveats, considerations:
 
 These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
-We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Theme-support), adding [other `bat` options](#bathelp-basic-alias), etc.
+We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Theme-support), adding [other `bat` options](#bathelp-alias-basic-configuration), etc.
 
 ### For Bash
 
