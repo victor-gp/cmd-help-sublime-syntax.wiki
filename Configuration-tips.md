@@ -120,7 +120,7 @@ Caveats, considerations:
 
 These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
-We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Theme-support), adding [other `bat` options you want](#bathelp-basic-alias), etc.
+We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Theme-support), adding [other `bat` options](#bathelp-basic-alias), etc.
 
 ### For Bash
 
