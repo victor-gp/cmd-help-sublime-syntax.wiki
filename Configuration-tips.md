@@ -118,9 +118,9 @@ Caveats, considerations:
 
 ## All of the above
 
-These snippets include all of the options discussed in this page. Use the one that applies to your shell.
+These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
-You may want to make this config yours by removing what you don't use, [customizing the `bat` theme](./Theme-support), adding [other `bat` options you want](#bathelp-basic-alias), etc.
+We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Theme-support), adding [other `bat` options you want](#bathelp-basic-alias), etc.
 
 ### For Bash
 
