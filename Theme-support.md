@@ -84,7 +84,7 @@ You can find screenshots for each working theme [in the demo branch.](https://gi
 
 Or better yet, look up [the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
 
-<img src="/assets/examples-theme/cmd-help-example.png" height="500" alt="alt text" />
+![alt text](/assets/examples-theme/cmd-help-example.png|height=500)
 
 <!--TODO: update & add images here
 
