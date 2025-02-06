@@ -85,9 +85,9 @@ Caveats, considerations:
 
 ## Removing special characters from the help message
 
-Some commands format their help messages with characters that are incompatible with the cmd-help syntax. In such cases, the syntax exits early to prevent making unintended modifications to the message.
+Some commands format their help messages with characters that are intractable to `cmd-help`. In such cases, the syntax exits early.
 
-However, you can ensure the syntax functions as expected by removing those special characters from the help message before parsing.
+However, you can ensure the syntax functions as expected by removing those special characters before `cmd-help` parses the help message.
 
 ### Removing overstrike formatting
 
