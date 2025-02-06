@@ -22,7 +22,7 @@ You can find examples of all the supported themes [in the demos section below](#
 
 We consider a `bat` theme to be supported if the colors it uses for each `cmd-help` scope (token type) are different.
 
-For instance: If both `--options` and `<arguments>` are highighted in green, then support for that theme is not ideal.
+For instance: If both `--options` and `<arguments>` are highlighted in green, then support for that theme is less than optimal.
 
 If a theme doesn't highlight a scope (i.e.: it's the same color as plain text), then it's also badly supported.
 
@@ -68,7 +68,7 @@ Note that `ansi`, `base16` and `base16-256` are 8-bit themes. [As explained in t
 
 <!--TODO: try base-16 themes on an actual base16 terminal theme...-->
 
-The themes that use italics for the `cmd-help` scopes are:
+The themes that use _italics_ for the `cmd-help` scopes are:
 
 - 1337
 - Dracula
