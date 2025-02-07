@@ -3,7 +3,7 @@ Welcome to the `cmd-help.sublime-syntax` wiki!
 ## User manual
 
 - [Configuration tips](./Configuration-tips)
-- [Bat theme support](./Bat-theme-support)
+- [`bat` theme support](./Bat-theme-support)
 - [Syntax highlight demo](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples) <!--//TODO: move command examples here-->
 - [Contributing to this wiki](./Contributing-to-this-wiki)
 
