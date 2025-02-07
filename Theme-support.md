@@ -1,5 +1,3 @@
-[[/assets/examples-theme/cmd-help-example.png|alt text]]
-
 ## Choosing a theme
 
 `cmd-help.sublime-syntax` works nicely with 2/3rds of the themes bundled with `bat`.
