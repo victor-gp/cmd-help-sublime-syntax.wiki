@@ -78,13 +78,12 @@ Caveats, considerations:
 
 - In some cases, `-h` is not a shorthand for `--help` (e.g.: `ls`).
 - To run the default, unaltered `--help`:
-  - On Zsh: prepend it with a backslash: `<CMD> \--help`
+  - On Zsh: prepend it with a backslash: `$ <CMD> \--help`
   - On Fish: press `Ctrl+Space` after `--help` and it won't expand the abbreviation.
-- Alternatively, you can name the alias something like `--helpb`
-  - Which is friendly to edit (add `b`) into a previous `--help` command with `ArrowUp`.
-  - As well as to edit out (remove `b`) when `bathelp` makes a mess.
+- Alternatively, you can name the alias something like `--helpb`.
+  - Which is friendly to edit into a previous `--help` command with `ArrowUp`.
 - Enhancing `--help` also has the benefit that you can add runtime options to `bathelp` (unlike when using a `help` function).
-  - e.g.: if you want a help message not to be paginated, you can do: `<CMD> --help --paging=never`
+  - e.g.: if you want a help message not to be paginated, you can do: `$ <CMD> --help --paging=never`
 
 ## Removing special characters from the help message
 
