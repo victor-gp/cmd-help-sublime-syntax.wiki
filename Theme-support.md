@@ -14,7 +14,7 @@ Here's an example with both options:
 alias bathelp="bat --plain --language=help --theme='Sublime Snazzy' --italic-text=always"
 ```
 
-<!--TODO: after updating 'Theme support demos'
+<!--TODO: after completing 'Theme support demo'
 You can find examples of all the supported themes [in the demos section below](#theme-support-demos).
 -->
 
@@ -78,28 +78,18 @@ The themes that use _italics_ for the `cmd-help` scopes are:
 - Monokai Extended Origin
 - Sublime Snazzy
 
+<!--TODO: remove after completing Theme-support-demo.md -->
 ## Theme support demos
 
 You can find screenshots for each working theme [in the demo branch.](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples/theme)
 
 Or better yet, look up [the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
 
-<!--TODO: update & add images here
-
-Sorted by `bat --list-themes` order. Unsupported themes not included.
-
-### `1337`
-### `1337` (with italics)
-### ...
-### `ansi` (dark terminal theme)
-### `ansi` (light terminal theme)
--->
-
 ## Make a custom theme
 
 You can also make a custom theme that targets the `cmd-help` scopes. You have to [add it to `bat` as a custom theme](https://github.com/sharkdp/bat#adding-new-themes) and then [configure it like any other theme.](#choosing-a-theme)
 
-Themes must be [`tmTheme` format files](https://www.sublimetext.com/docs/color_schemes_tmtheme.html). For instance, [this theme](https://github.com/victor-gp/dotfiles/blob/7ac38ff79a916fc42bf20af97804518ac874139e/misc/bat/themes/custom16.tmTheme#L150) targets `cmd-help` (among a few other syntaxes).
+Themes must be [`tmTheme` format files](https://www.sublimetext.com/docs/color_schemes_tmtheme.html). For instance, [this custom theme](https://github.com/victor-gp/dotfiles/blob/7ac38ff79a916fc42bf20af97804518ac874139e/misc/bat/themes/custom16.tmTheme#L150) targets `cmd-help` (among a few other syntaxes).
 
 <!--TODO: minimal set of scopes
 This is the minimal set of scopes your theme has to target:
