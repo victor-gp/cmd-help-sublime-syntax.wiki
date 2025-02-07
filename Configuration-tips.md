@@ -1,6 +1,6 @@
 The following configuration tips work for **Bash, Zsh and Fish** unless otherwise stated.
 
-These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, `.bash_profile`, `.zprofile`, etc.)
+These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, etc.)
 
 There's [a snippets section at the end](#all-of-the-above) including all of the options discussed here.
 
