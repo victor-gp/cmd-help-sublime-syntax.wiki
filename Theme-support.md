@@ -1,3 +1,5 @@
+[[/assets/examples-theme/cmd-help-example.png|alt text]]
+
 ## Choosing a theme
 
 `cmd-help.sublime-syntax` works nicely with 2/3rds of the themes bundled with `bat`.
@@ -83,8 +85,6 @@ The themes that use _italics_ for the `cmd-help` scopes are:
 You can find screenshots for each working theme [in the demo branch.](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples/theme)
 
 Or better yet, look up [the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
-
-![alt text](/assets/examples-theme/cmd-help-example.png|height=500)
 
 <!--TODO: update & add images here
 
