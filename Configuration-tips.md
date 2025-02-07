@@ -4,7 +4,7 @@ These config lines should go in your respective shell's configuration file (`.ba
 
 There's [a snippets section at the end](#all-of-the-above) including all of the options discussed here.
 
-**[Contributions are welcome](./Contributing-to-this-wiki) for covering other shell environments,** including Windows shells like Powershell.
+**[Contributions are very welcome](./Contributing-to-this-wiki) for covering other shell environments,** including Windows shells like Powershell.
 
 ## `bathelp` alias (basic configuration)
 
