@@ -28,8 +28,8 @@ Whenever a new version of `bat` is released:
   - [ ] commit any changes
 
 - [ ] update docs/wiki as needed
-  - if a theme regression file changed, update [the theme's demo screenshot](./Theme-support#theme-support-demos)
-  - see also if that theme's [reported support level](./Theme-support#list-of-themes-by-support-level) should change
+  - if a theme regression file changed, update [the theme's demo screenshot](./Bat-theme-support#theme-support-demos)
+  - see also if that theme's [reported support level](./Bat-theme-support#list-of-themes-by-support-level) should change
 
 - [ ] consider adding the current `bat` help messages (`--help` and `-h`) to the test body
   - (you need to update your local bat installation to do this)
