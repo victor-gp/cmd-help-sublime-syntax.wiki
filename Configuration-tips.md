@@ -48,8 +48,11 @@ end
 Caveats, considerations:
 
 - [Bash has a `help` builtin](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-help), this function would override it.
-- You could name the function differently, e.g.: `helpb`, `helb`, `belp`.
-- Or if you override it, you can still use the original with the `command` builtin: `$ command help <ARGS>`
+  - You could name the function differently, e.g.: `helpb`, `bhelp`.
+  - Or if you override it, you can still use the original with the `command` builtin: `$ command help <ARGS>`
+- This works for subcommands too: you can do `$ help <CMD> <SUBCMD>`
+- It can even handle alternative help options (depending on the command), e.g.: `$ help bat -h`
+  - And when it doesn't work, you can always fallback to `bathelp`.
 
 ## `--help` enhancement (Zsh, Fish)
 
