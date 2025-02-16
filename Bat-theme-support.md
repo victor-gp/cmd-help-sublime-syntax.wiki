@@ -30,7 +30,7 @@ Some scopes are less relevant than others, and lacking support for them is not s
 
 ### List of themes by support level
 
-- Ideal support
+- Optimal support
   - `Monokai Extended` (default)
   - `Monokai Extended Light` (default light)
   - `1337`
