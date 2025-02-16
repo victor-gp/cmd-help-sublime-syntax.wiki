@@ -4,14 +4,14 @@
 
 But it's still worth checking that your default `bat` theme is included in [the list of supported themes below.](#list-of-themes-by-support-level)
 
-If it's unsupported and you want to use a different theme for `bathelp`, then add `--theme="<THEME_NAME>"` to [your `bathelp` options.](./Configuration-tips#bathelp-alias-basic-configuration).
+If it's unsupported and you want to use a different theme for `bathelp`, then add `--theme='<THEME_NAME>'` to [your `bathelp` options.](./Configuration-tips#bathelp-alias-basic-configuration).
 
 Some themes also highlight with italic styles. If they do (see [below](#other-theme-features)) and you want to enable it, you should add `--italic-text=always`.
 
 Here's an example with both options:
 
 ```sh
-alias bathelp='bat --plain --language=help --theme="Sublime Snazzy" --italic-text=always'
+alias bathelp="bat --plain --language=help --theme='Sublime Snazzy' --italic-text=always"
 ```
 
 <!--TODO: after completing 'Theme support demo'

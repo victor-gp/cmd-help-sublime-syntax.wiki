@@ -13,14 +13,14 @@ Add an alias with all the options you want when running a help message through `
 For instance, the bare minimum is this:
 
 ```sh
-alias bathelp='bat --plain --language=help'
+alias bathelp="bat --plain --language=help"
 ```
 
 Then you can use it like `$ <CMD> --help | bathelp`
 
 You may want to add further options to the `bat` command:
 
-- `--theme="<THEME_NAME>"`, if you want to use [a different `bat` theme than your default.](./Bat-theme-support)
+- `--theme='<THEME_NAME>'`, if you want to use [a different `bat` theme than your default.](./Bat-theme-support)
 - `--paging=always` if you want `bat` to always use a pager when displaying the help message, even when it fits the screen.
 - `--paging=never` if you never want, even when the help message doesn't fit the screen.
 - etc.
@@ -110,7 +110,7 @@ Most commands don't include this kind of formatting in their help message when t
 You can remove escape sequences by adding `--strip-ansi` to your `bathelp` options:
 
 ```sh
-alias bathelp='bat --plain --language=help --strip-ansi=always'
+alias bathelp="bat --plain --language=help --strip-ansi=always"
 ```
 
 Caveats, considerations:
