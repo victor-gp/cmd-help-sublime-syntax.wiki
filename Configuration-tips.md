@@ -20,7 +20,7 @@ Then you can use it like `$ <CMD> --help | bathelp`
 
 You may want to add further options to the `bat` command:
 
-- `--theme=<THEME_NAME>`, if you want to use [a different `bat` theme than your default.](./Bat-theme-support)
+- `--theme="<THEME_NAME>"`, if you want to use [a different `bat` theme than your default.](./Bat-theme-support)
 - `--paging=always` if you want `bat` to always use a pager when displaying the help message, even when it fits the screen.
 - `--paging=never` if you never want, even when the help message doesn't fit the screen.
 - etc.
