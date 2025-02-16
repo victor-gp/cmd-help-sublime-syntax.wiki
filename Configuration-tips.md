@@ -50,9 +50,9 @@ Caveats, considerations:
 - [Bash has a `help` builtin](https://www.gnu.org/software/bash/manual/html_node/Bash-Builtins.html#index-help), this function would override it.
   - You could name the function differently, e.g.: `helpb`, `bhelp`.
   - Or if you override it, you can still use the original with the `command` builtin: `$ command help <ARGS>`
-- A `help` function works for subcommands too, you can do `$ help <CMD> <SUBCMD>`
-- It can even handle alternative help options (depending on the command), e.g.: `$ help bat -h`
-  - And when it doesn't work, you can always fallback to `bathelp`.
+- This function works for subcommands too, you can do `$ help <CMD> <SUBCMD>`. Try  `$ help git commit`
+- Depending on the command, it may also handle alternative help options, e.g., `$ help bat -h`
+  - When it doesn't work, you can always fall back to `bathelp`.
 
 ## `--help` enhancement (Zsh, Fish)
 
