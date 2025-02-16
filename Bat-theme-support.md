@@ -11,7 +11,7 @@ Some themes also highlight with italic styles. If they do (see [below](#other-th
 Here's an example with both options:
 
 ```sh
-alias bathelp="bat --plain --language=help --theme='Sublime Snazzy' --italic-text=always"
+alias bathelp='bat --plain --language=help --theme="Sublime Snazzy" --italic-text=always'
 ```
 
 <!--TODO: after completing 'Theme support demo'
