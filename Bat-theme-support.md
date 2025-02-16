@@ -22,7 +22,7 @@ You can find examples of all the supported themes [in the demos section below](#
 
 We consider a `bat` theme to be supported if the colors it uses for each `cmd-help` scope (token type) are different.
 
-For instance: If both `--options` and `<arguments>` are highlighted in green, then support for that theme is less than optimal.
+For instance: If both `--options` and `<arguments>` are highlighted in green, then support for that theme is suboptimal.
 
 If a theme doesn't highlight a scope (i.e.: it's the same color as plain text), then it's also badly supported.
 
