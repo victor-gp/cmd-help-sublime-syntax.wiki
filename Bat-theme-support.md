@@ -57,7 +57,7 @@ Some scopes are less relevant than others, and lacking support for them is not s
   - `DarkNeon`: options not colorized
   - `Nord`: headings = options, subcommands & pathnames not colorized
   - `base16` on a light terminal theme: normal text barely visible
-  - `base16-256` on a dark terminal theme: subcomands colorized in black (poor contrast with background color)
+  - `base16-256` on a dark terminal theme: subcommands colorized in black (poor contrast with background color)
   - `base16-256` on a light terminal theme: normal text colorized in grey (barely visible, poor contrast)
   - `gruvbox-dark`: headings = options, pathnames not colorized
   - `gruvbox-light`: headings = options, pathnames not colorized
