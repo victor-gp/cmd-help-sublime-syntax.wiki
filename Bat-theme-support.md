@@ -6,7 +6,7 @@ But it's still worth checking that your default `bat` theme is included in [the 
 
 If it's unsupported and you want to use a different theme for `bathelp`, then add `--theme='<THEME_NAME>'` to [your `bathelp` options.](./Configuration-tips#bathelp-alias-basic-configuration)
 
-[Some themes also highlight with italic styles](#other-theme-features). If you want to enable it, you should add `--italic-text=always`.
+[Some themes also highlight with italic styles](#other-theme-features). If you want to enable that, you should add `--italic-text=always`.
 
 Here's an example with both options:
 
@@ -69,9 +69,11 @@ Link directly on the theme name, don't do "(demo)" links.
 
 ### Other theme features
 
-Note that `ansi`, `base16` and `base16-256` are [8-bit themes](https://github.com/sharkdp/bat/#8-bit-themes), they adapt to the colors defined by your terminal program.
+Note that `ansi`, `base16` and `base16-256` are [8-bit themes](https://github.com/sharkdp/bat/#8-bit-themes), which means that they depend on the colors configured by your terminal application.
 
-<!--TODO: try base-16 themes on an actual base16 terminal theme...-->
+<!--TODO: try base-16 themes on an actual base16 terminal theme...
+See if they're actually supported after all.
+-->
 
 The themes that use _italics_ for the `cmd-help` scopes are:
 
