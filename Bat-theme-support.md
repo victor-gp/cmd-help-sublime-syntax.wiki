@@ -4,9 +4,9 @@
 
 But it's still worth checking that your default `bat` theme is included in [the list of supported themes below.](#list-of-themes-by-support-level)
 
-If it's unsupported and you want to use a different theme for `bathelp`, then add `--theme='<THEME_NAME>'` to [your `bathelp` options.](./Configuration-tips#bathelp-alias-basic-configuration).
+If it's unsupported and you want to use a different theme for `bathelp`, then add `--theme='<THEME_NAME>'` to [your `bathelp` options.](./Configuration-tips#bathelp-alias-basic-configuration)
 
-Some themes also highlight with italic styles. If they do (see [below](#other-theme-features)) and you want to enable it, you should add `--italic-text=always`.
+[Some themes also highlight with italic styles](#other-theme-features). If you want to enable it, you should add `--italic-text=always`.
 
 Here's an example with both options:
 
@@ -29,6 +29,11 @@ If a theme doesn't highlight a scope (i.e.: it's the same color as plain text), 
 Some scopes are less relevant than others, and lacking support for them is not so important. For instance, it's not a big deal if `path/names` are highlighted with the same color as arguments, or not highlighted at all.
 
 ### List of themes by support level
+
+<!--TODO: after completing 'Theme support demo'
+Link each of these themes to its section in the demo.
+Link directly on the theme name, don't do "(demo)" links.
+-->
 
 - Optimal support
   - `Monokai Extended` (default)
@@ -64,7 +69,7 @@ Some scopes are less relevant than others, and lacking support for them is not s
 
 ### Other theme features
 
-Note that `ansi`, `base16` and `base16-256` are 8-bit themes. [As explained in the `bat` Readme](https://github.com/sharkdp/bat/#8-bit-themes), they adapt to the colors defined by your terminal program.
+Note that `ansi`, `base16` and `base16-256` are [8-bit themes](https://github.com/sharkdp/bat/#8-bit-themes), they adapt to the colors defined by your terminal program.
 
 <!--TODO: try base-16 themes on an actual base16 terminal theme...-->
 
@@ -81,15 +86,15 @@ The themes that use _italics_ for the `cmd-help` scopes are:
 <!--TODO: remove after completing Theme-support-demo.md -->
 ## Theme support demos
 
-You can find screenshots for each working theme [in the demo branch.](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples/theme)
+[Find screenshots for each working theme in the demo branch.](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples/theme)
 
-Or better yet, look up [the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
+Or better yet, [look up the screenshots in this PR](https://github.com/victor-gp/cmd-help-sublime-syntax/pull/17), which is more recent.
 
 ## Creating a custom theme
 
-You can also create a custom theme that targets the `cmd-help` scopes. You have to [add it to `bat` as a custom theme](https://github.com/sharkdp/bat#adding-new-themes) and then [configure it like any other theme.](#choosing-a-theme)
+You can also create a custom theme that targets the `cmd-help` scopes. You have to [add it to `bat` as a custom theme](https://github.com/sharkdp/bat#adding-new-themes) and then you can [configure it like any other theme.](#choosing-a-theme)
 
-Themes must be [`tmTheme` format files](https://www.sublimetext.com/docs/color_schemes_tmtheme.html). For instance, [this custom theme](https://github.com/victor-gp/dotfiles/blob/7ac38ff79a916fc42bf20af97804518ac874139e/misc/bat/themes/custom16.tmTheme#L150) targets `cmd-help` (among a few other syntaxes).
+Themes must follow [the `tmTheme` format](https://www.sublimetext.com/docs/color_schemes_tmtheme.html). For instance, [this custom theme](https://github.com/victor-gp/dotfiles/blob/7ac38ff79a916fc42bf20af97804518ac874139e/misc/bat/themes/custom16.tmTheme#L150) targets `cmd-help` (among a few other syntaxes).
 
 <!--TODO: minimal set of scopes
 This is the minimal set of scopes your theme has to target:
