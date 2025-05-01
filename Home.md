@@ -6,6 +6,10 @@ Welcome to the `cmd-help.sublime-syntax` wiki!
 - [`bat` theme support](./Bat-theme-support)
 - [Syntax highlight demo](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/demo/examples) <!--//TODO: move command examples here-->
 
+## Development
+
+//TODO
+
 ## Maintenance
 
 - [How to update `cmd‐help` after a `bat` release](./How-to-update-cmd‐help-after-a-bat-release)
