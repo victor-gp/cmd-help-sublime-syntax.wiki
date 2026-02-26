@@ -33,13 +33,3 @@ Whenever a new version of `bat` is released:
 
 - [ ] consider adding the current `bat` help messages (`--help` and `-h`) to the test body
   - (you need to update your local bat installation to do this)
-
-## For the version after v0.25.0
-
-Remove [this patch](https://github.com/victor-gp/cmd-help-sublime-syntax/commit/02816d068a6038d4586a0225c446e38808932c02#diff-77e6c59c85d488e4fe7ffc66d6e4787e2bfd9ea649687a987eb0513604fb21d1L13), because the root bug was fixed on [bat #3188](https://github.com/sharkdp/bat/issues/3188).
-
-Affected scripts:
-
-- `inner_theme_regression.sh`
-- `inner_demo_themes.sh`
-- etc. ?
