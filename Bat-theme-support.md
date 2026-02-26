@@ -59,6 +59,7 @@ Link directly on the theme name, don't do "(demo)" links.
   - `zenburn`: headings = subcommands = pathnames (regular issues)
 
 - Unsupported
+  - `Catpuccin` (Frappe, Latte, Macchiato, Mocha): subcommands not colorized
   - `DarkNeon`: options not colorized
   - `Nord`: headings = options, subcommands & pathnames not colorized
   - `base16` on a light terminal theme: normal text barely visible
@@ -78,6 +79,7 @@ See if they're actually supported after all.
 The themes that use _italics_ for the `cmd-help` scopes are:
 
 - 1337
+- Catppuccin (Frappe, Latte, Macchiato, Mocha)
 - Dracula
 - Monokai Extended (, Bright, Light, Origin)
 - Sublime Snazzy
