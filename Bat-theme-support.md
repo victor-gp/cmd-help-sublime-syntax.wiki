@@ -79,10 +79,7 @@ The themes that use _italics_ for the `cmd-help` scopes are:
 
 - 1337
 - Dracula
-- Monokai Extended Bright
-- Monokai Extended
-- Monokai Extended Light
-- Monokai Extended Origin
+- Monokai Extended (, Bright, Light, Origin)
 - Sublime Snazzy
 
 <!--TODO: remove after completing Theme-support-demo.md -->
