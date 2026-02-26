@@ -4,6 +4,8 @@ The check_bat_ci_compliance.sh script links to this page. If we rename this page
 https://github.com/victor-gp/cmd-help-sublime-syntax/blob/0ed244b23a52fb960f7b46b75e9378000ade5ea3/scripts/check_bat_ci_compliance.sh#L23
 -->
 
+## Motivation
+
 In the `bat` project, they use a sample test message to test `cmd-help` for regression ([source](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/source/cmd-help/test.cmd-help), [highlighted](https://github.com/sharkdp/bat/blob/master/tests/syntax-tests/highlighted/cmd-help/test.cmd-help)).
 
 We also track that sample in this project: [source](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/source/bat-short-0.22.1.txt), [highlighted](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/tests/highlighted/bat-short-0.22.1.txt).
