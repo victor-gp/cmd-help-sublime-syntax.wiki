@@ -1,15 +1,3 @@
-- [Requirements](#requirements)
-- [Sublime Syntaxes](#sublime-syntaxes)
-  - [This syntax](#this-syntax)
-- [Testing](#testing)
-  - [Syntax tests](#syntax-tests)
-  - [Highlight regression tests](#highlight-regression-tests)
-  - [Theme regression tests](#theme-regression-tests)
-- [Finding pending tasks](#finding-pending-tasks)
-- [Sample development workflow](#sample-development-workflow)
-- [Chores](#chores)
-- [Contact](#contact)
-
 ## Requirements
 
 - bash

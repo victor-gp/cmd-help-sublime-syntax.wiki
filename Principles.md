@@ -1,9 +1,3 @@
-- [Trade offs](#trade-offs)
-- [Tests first](#tests-first)
-- [Scope names](#scope-names)
-  - [Constraints on Monokai](#constraints-on-monokai)
-- [Coding style](#coding-style)
-
 ## Trade offs
 
 - **False positives << False negatives.** Colorizing normal text by mistake is much worse than leaving a relevant token unstyled.
