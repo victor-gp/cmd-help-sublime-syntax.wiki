@@ -1,9 +1,7 @@
-# Principles
-
 - [Trade offs](#trade-offs)
 - [Tests first](#tests-first)
 - [Scope names](#scope-names)
-  * [Constraint on Monokai](#constraint-on-monokai)
+  - [Constraints on Monokai](#constraints-on-monokai)
 - [Coding style](#coding-style)
 
 ## Trade offs

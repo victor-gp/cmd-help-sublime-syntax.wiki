@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Current
 
 0. Keep iterating on the syntax

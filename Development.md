@@ -1,15 +1,13 @@
-# Development
-
 - [Requirements](#requirements)
 - [Sublime Syntaxes](#sublime-syntaxes)
-  * [This syntax](#this-syntax)
+  - [This syntax](#this-syntax)
 - [Testing](#testing)
-  * [Syntax tests](#syntax-tests)
-  * [Highlight regression tests](#highlight-regression-tests)
-  * [Theme regression tests](#theme-regression-tests)
+  - [Syntax tests](#syntax-tests)
+  - [Highlight regression tests](#highlight-regression-tests)
+  - [Theme regression tests](#theme-regression-tests)
 - [Finding pending tasks](#finding-pending-tasks)
 - [Sample development workflow](#sample-development-workflow)
-- [Chores](#Chores)
+- [Chores](#chores)
 - [Contact](#contact)
 
 ## Requirements
@@ -53,6 +51,8 @@ You can also configure your IDE to highlight `.sublime-syntax` files like YAML c
 
 ## Testing
 
+<!--TODO move Testing to its own wiki page?-->
+
 Tests in this project are cheap as fuck (in time & space) so don't hesitate to run them often and add new ones as required.
 
 The project uses two classes of tests:
@@ -65,7 +65,7 @@ You can load them with `$ source scripts/cli-utils`
 
 ### Syntax tests
 
-These are assertion-based. They live in [`tests/syntax/`](../tests/syntax/).
+These are assertion-based. They live in [`tests/syntax/`](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/main/tests/syntax).
 You can find how they work in [the official documentation](http://www.sublimetext.com/docs/syntax.html#testing).
 
 You can run them with `$ tests/syntax.py`
