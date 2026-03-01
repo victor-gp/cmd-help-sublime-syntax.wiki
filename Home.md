@@ -8,9 +8,9 @@ Welcome to the `cmd-help.sublime-syntax` wiki!
 
 ## Development
 
-See [Development.md](https://github.com/victor-gp/cmd-help-sublime-syntax/blob/main/docs/Development.md) and [the other docs](https://github.com/victor-gp/cmd-help-sublime-syntax/tree/main/docs).
-
-//TODO move here
+- [Development](./Development)
+- [Principles](./Principles)
+- [Roadmap](./Roadmap)
 
 ## Maintenance
 
