@@ -2,7 +2,7 @@ The following configuration tips work for **Bash, Zsh and Fish** unless otherwis
 
 These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, etc.)
 
-There's [a snippets section at the end](#all-of-the-above) including all of the options discussed here.
+There's [a snippets section at the end](#configuration-snippets) including all of the options discussed here.
 
 **[Contributions are very welcome](./Contributing-to-this-wiki) for covering other shell environments,** including Windows shells like Powershell.
 
@@ -118,7 +118,7 @@ Caveats, considerations:
 - If the help message is already formatted (especially with ANSI color codes), chances are that `cmd-help` won't do a better job at highlighting the message's syntax.
 - On the other hand, you may still prefer the familiarity and consistency of the `bathelp` syntax highlighing.
 
-## All of the above
+## Configuration snippets
 
 These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
