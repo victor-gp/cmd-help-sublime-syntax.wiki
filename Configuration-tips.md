@@ -39,7 +39,7 @@ help() {
 
 For Fish:
 
-```fish
+```sh
 function help
     $argv --help 2>&1 | bathelp
 end
@@ -62,14 +62,14 @@ You can also do the same for the shorthand `-h`.
 
 For Zsh:
 
-```zsh
+```sh
 alias -g -- --help='--help 2>&1 | bathelp'
 alias -g -- -h='-h 2>&1 | bathelp'
 ```
 
 For Fish:
 
-```fish
+```sh
 abbr --add --position=anywhere -- --help '--help 2>&1 | bathelp'
 abbr --add --position=anywhere -- -h '-h 2>&1 | bathelp'
 ```
@@ -126,7 +126,7 @@ We recommend that you make this config yours by removing things you don't want/n
 
 ### For Bash
 
-```bash
+```sh
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
 help() {
     "$@" --help 2>&1 | bathelp
@@ -135,7 +135,7 @@ help() {
 
 ### For Zsh
 
-```zsh
+```sh
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
 help() {
     "$@" --help 2>&1 | bathelp
@@ -146,7 +146,7 @@ alias -g -- -h='-h 2>&1 | bathelp'
 
 ### For Fish
 
-```fish
+```sh
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
 function help
     $argv --help 2>&1 | bathelp
