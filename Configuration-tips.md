@@ -127,7 +127,10 @@ We recommend that you make this config yours by removing things you don't want/n
 ### For Bash
 
 ```sh
+# colorize --help messages
+# usage: <cmd> --help | bathelp
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+# usage: help <cmd>
 help() {
     "$@" --help 2>&1 | bathelp
 }
@@ -136,10 +139,14 @@ help() {
 ### For Zsh
 
 ```sh
+# colorize --help messages
+# usage: <cmd> --help | bathelp
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+# usage: help <cmd>
 help() {
     "$@" --help 2>&1 | bathelp
 }
+# usage: <cmd> --help, <cmd> -h
 alias -g -- --help='--help 2>&1 | bathelp'
 alias -g -- -h='-h 2>&1 | bathelp'
 ```
@@ -147,10 +154,14 @@ alias -g -- -h='-h 2>&1 | bathelp'
 ### For Fish
 
 ```sh
+# colorize --help messages
+# usage: <cmd> --help | bathelp
 alias bathelp="sed 's/.\x08//g' | bat --plain --language=help --strip-ansi=always"
+# usage: help <cmd>
 function help
     $argv --help 2>&1 | bathelp
 end
+# usage: <cmd> --help, <cmd> -h
 abbr --add --position=anywhere -- --help '--help 2>&1 | bathelp'
 abbr --add --position=anywhere -- -h '-h 2>&1 | bathelp'
 ```
