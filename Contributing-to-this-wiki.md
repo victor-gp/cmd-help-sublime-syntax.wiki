@@ -1,5 +1,3 @@
-## Welcome! <!-- markdownlint-disable-line MD026 -->
-
 Contributions to this wiki are welcome, especially on [the User Manual pages](./Home#user-manual).
 
 Some ways you can help include:
