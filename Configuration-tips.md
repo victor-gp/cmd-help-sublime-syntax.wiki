@@ -122,11 +122,11 @@ Caveats, considerations:
 
 These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
-These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, etc.)
-
-We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Bat-theme-support), perhaps [adding other `bat` options](#bathelp-alias-basic-configuration), etc.
+We recommend that you make this config yours by removing things you don't want, [customizing the `bat` theme](./Bat-theme-support), etc.
 
 ### For Bash
+
+Place this in your `.bashrc` file:
 
 ```sh
 # colorize --help messages
@@ -139,6 +139,8 @@ help() {
 ```
 
 ### For Zsh
+
+Place this in your `.zshrc` file:
 
 ```sh
 # colorize --help messages
@@ -154,6 +156,8 @@ alias -g -- -h='-h 2>&1 | bathelp'
 ```
 
 ### For Fish
+
+Place this in your `.config.fish` file:
 
 ```sh
 # colorize --help messages
