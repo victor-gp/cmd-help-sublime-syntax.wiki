@@ -14,6 +14,7 @@ The easiest way to contribute is by [opening an issue in the main `cmd-help` rep
 
 You can explain the changes you want to see and we can work together to add them to the wiki.
 
+<!--
 Alternatively, [this StackOverflow answer](https://stackoverflow.com/questions/10642928/how-can-i-make-a-pull-request-for-a-wiki-page-on-github/11481887#11481887) describes an approach for non-maintainers to contribute edits to a GitHub Wiki.
 
 <!--TODO: host my own fork of this wiki?
