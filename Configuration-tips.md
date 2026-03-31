@@ -122,6 +122,8 @@ Caveats, considerations:
 
 These snippets include all of the options discussed in this page. Use the snippet that applies to your shell.
 
+These config lines should go in your respective shell's configuration file (`.bashrc`, `.zshrc`, `.config.fish`, etc.)
+
 We recommend that you make this config yours by removing things you don't want/need, [customizing the `bat` theme](./Bat-theme-support), perhaps [adding other `bat` options](#bathelp-alias-basic-configuration), etc.
 
 ### For Bash
